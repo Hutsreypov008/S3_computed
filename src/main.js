@@ -1,4 +1,4 @@
 import { createApp } from 'vue'
-import studentTracking from './studentTracking.vue'
+import FinanTracking from './FinanTracking.vue'
 import "@/style/main.css"
-createApp(studentTracking).mount('#app')
+createApp(FinanTracking).mount('#app')
